@@ -60,7 +60,7 @@ OC.L10N.register(
     "Delete" : "Suprimir",
     "You may create conversion batches to convert existing media based on a set of rules." : "Podeu crear lots de conversió per a convertir fitxers multimèdia existents segons un conjunt de regles.",
     "Path name" : "Nom del camí",
-    "matches" : "coincidències",
+    "matches" : "coincideix amb",
     "does not match" : "no encaixa",
     "is" : "és",
     "is not" : "no és"

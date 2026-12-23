@@ -1,0 +1,7 @@
+{ "translations": {
+    "Save" : "Save",
+    "Yes" : "हाँ",
+    "Cancel" : "Cancel",
+    "Delete" : "Delete"
+},"pluralForm" :"nplurals=2; plural=(n != 1);"
+}
